@@ -30,3 +30,12 @@ coder:
   #tls:
   #  secretNames:
   #    - my-tls-secret-name
+
+postresql:
+  auth:
+    username: coder
+    password: coder
+    database: coder
+  primary:
+    persistence:
+      size: 10Gi
