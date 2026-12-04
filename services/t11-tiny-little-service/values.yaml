@@ -1,0 +1,21 @@
+tiny-little-service:
+  resources:
+    requests:
+      cpu: 10m
+      memory: 32Mi
+    limits:
+      cpu: 100m
+      memory: 128Mi
+
+  service:
+    type: ClusterIP
+  serviceAccount:
+    automount: false
+  ingress:
+    enabled: true
+    className: "nginx"
+    hosts:
+      - host: foo.diamond.ac.uk
+        paths:
+          - path: /
+            pathType: Prefix

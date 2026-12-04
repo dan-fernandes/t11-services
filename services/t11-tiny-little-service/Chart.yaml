@@ -1,0 +1,11 @@
+apiVersion: v2
+name: t11-tiny-little-service
+
+version: 1.0.0
+
+type: application
+
+dependencies:
+  - name: tiny-little-service
+    version: 1.1.0
+    repository: "oci://ghcr.io/dan-fernandes/charts"
